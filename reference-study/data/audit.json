@@ -1,0 +1,162 @@
+{
+  "archived_mean": 0.4912421724137931,
+  "groups": {
+    "Full credit": 2,
+    "Partial credit": 23,
+    "Zero with file": 2,
+    "Zero without file": 2
+  },
+  "lost": 14.753977,
+  "partial_share": 0.7288866588310393,
+  "array_shape": [
+    5,
+    5
+  ],
+  "entry_y": 12470.0,
+  "tray_width": 683.0,
+  "bus_width": 128.0,
+  "floor": 300.0,
+  "nominal": [
+    0,
+    0,
+    314.5,
+    380.0,
+    1,
+    1
+  ],
+  "min_symmetric_entry_tolerance": 352.75,
+  "positions": 1681,
+  "center_fail": 0,
+  "face_fail": 487,
+  "opposite_8mm": [
+    8,
+    -8,
+    298.5,
+    380.0,
+    1,
+    1
+  ],
+  "common_fail": 0,
+  "relative_shift_pass": [
+    -24,
+    -23,
+    -22,
+    -21,
+    -20,
+    -19,
+    -18,
+    -17,
+    -16,
+    -15,
+    -14,
+    -13,
+    -12,
+    -11,
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "original": {
+    "checked": 25,
+    "violations": 0,
+    "tightest": {
+      "gap": 314.5,
+      "pair": [
+        "1",
+        "1"
+      ],
+      "slack": 14.5,
+      "axis_gaps": [
+        0.0,
+        314.5,
+        0.0
+      ]
+    },
+    "axis": "y",
+    "basis": "Largest clear axis between full AABBs. Rigid first-group translation relative to second; other obstacles and endpoints excluded.",
+    "negative_limit": {
+      "value": -24.5,
+      "pair": [
+        "5",
+        "5"
+      ]
+    },
+    "positive_limit": {
+      "value": 14.5,
+      "pair": [
+        "1",
+        "1"
+      ]
+    },
+    "robust_to_independent_plus_minus": 8.0,
+    "robust_pass": false
+  },
+  "recenter_by": -5.0,
+  "recentered": {
+    "checked": 25,
+    "violations": 0,
+    "tightest": {
+      "gap": 316.0,
+      "pair": [
+        "4",
+        "4"
+      ],
+      "slack": 16.0,
+      "axis_gaps": [
+        316.0,
+        0.0,
+        0.0
+      ]
+    },
+    "axis": "y",
+    "basis": "Largest clear axis between full AABBs. Rigid first-group translation relative to second; other obstacles and endpoints excluded.",
+    "negative_limit": {
+      "value": -19.5,
+      "pair": [
+        "5",
+        "5"
+      ]
+    },
+    "positive_limit": {
+      "value": 19.5,
+      "pair": [
+        "1",
+        "1"
+      ]
+    },
+    "robust_to_independent_plus_minus": 8.0,
+    "robust_pass": true
+  },
+  "best_integer_gap": 316.0,
+  "best_integer_deltas": [
+    -8,
+    -7,
+    -6,
+    -5,
+    -4,
+    -3,
+    -2
+  ]
+}

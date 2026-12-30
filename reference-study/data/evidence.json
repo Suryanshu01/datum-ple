@@ -1,0 +1,327 @@
+{
+  "archive": {
+    "disciplines": {
+      "Civil": {
+        "tasks": 9,
+        "mean": 0.617013,
+        "full": 1,
+        "partial": 7,
+        "zero_file": 0,
+        "zero_empty": 1
+      },
+      "Electrical": {
+        "tasks": 9,
+        "mean": 0.482183,
+        "full": 1,
+        "partial": 7,
+        "zero_file": 0,
+        "zero_empty": 1
+      },
+      "Mechanical": {
+        "tasks": 7,
+        "mean": 0.447678,
+        "full": 0,
+        "partial": 5,
+        "zero_file": 2,
+        "zero_empty": 0
+      },
+      "Structural": {
+        "tasks": 4,
+        "mean": 0.304878,
+        "full": 0,
+        "partial": 4,
+        "zero_file": 0,
+        "zero_empty": 0
+      }
+    },
+    "files": 39,
+    "total_steps": 2441,
+    "calls": 2691,
+    "last_tool": [
+      "foundation-strategy",
+      "solar-witness-test-package"
+    ],
+    "mapping_matches": true,
+    "completion_at_recorded_step": {
+      "24": {
+        "finished": 0,
+        "exposures": 694
+      },
+      "48": {
+        "finished": 3,
+        "exposures": 1341
+      },
+      "72": {
+        "finished": 12,
+        "exposures": 1867
+      },
+      "96": {
+        "finished": 18,
+        "exposures": 2174
+      },
+      "120": {
+        "finished": 22,
+        "exposures": 2344
+      },
+      "144": {
+        "finished": 25,
+        "exposures": 2418
+      },
+      "160": {
+        "finished": 27,
+        "exposures": 2441
+      }
+    }
+  },
+  "estimate": {
+    "checked": 7,
+    "largest_absolute_difference": "0.1326063281639543587899",
+    "over_tolerance": 0,
+    "sample": [],
+    "rounded_line_disagreements": 1,
+    "examples": [
+      "C06"
+    ],
+    "saved_sum": "1295288.08",
+    "recomputed_sum": "1295288.60287418750889697519569",
+    "sum_then_round": "1295289",
+    "round_then_sum": "1295289",
+    "reported": "1295288",
+    "summary_agrees": false,
+    "passed": false,
+    "basis": "Sum before rounding, half away from zero. Inspect line rounding separately. Input completeness and the formula basis require independent verification.",
+    "factor": "1.415724003148991697253764400",
+    "recomputed_at_cent_precision": "1295288.60"
+  },
+  "geometry": [
+    {
+      "design": "Original",
+      "spread_mm": 0,
+      "east_return_mm": 0,
+      "added_length_mm": 0.0,
+      "y_limit_mm": 7.25,
+      "xy_limit_mm": 7.25,
+      "nominal_mm": 314.5,
+      "worst_at_9mm": 296.5,
+      "placements": 2825761,
+      "failures": 1176847,
+      "missed_by_y_only": 358200
+    },
+    {
+      "design": "Spread only",
+      "spread_mm": 5,
+      "east_return_mm": 0,
+      "added_length_mm": 0.0,
+      "y_limit_mm": 9.75,
+      "xy_limit_mm": 8.0,
+      "nominal_mm": 316.0,
+      "worst_at_9mm": 298.0,
+      "placements": 2825761,
+      "failures": 1142322,
+      "missed_by_y_only": 365700
+    },
+    {
+      "design": "Spread and east return",
+      "spread_mm": 5,
+      "east_return_mm": 3.5,
+      "added_length_mm": 7.0,
+      "y_limit_mm": 9.75,
+      "xy_limit_mm": 9.75,
+      "nominal_mm": 319.5,
+      "worst_at_9mm": 301.5,
+      "placements": 2825761,
+      "failures": 1058211,
+      "missed_by_y_only": 281589
+    }
+  ],
+  "cost": {
+    "priced": 75,
+    "matched": 11,
+    "higher": 6,
+    "lower": 4,
+    "same": 1,
+    "median_delta": 0.002,
+    "frontier": [
+      {
+        "model": "Llama 4 Maverick",
+        "harness": "OpenCode",
+        "mean_score": "0.000",
+        "usd_per_task": "0.004",
+        "estimated": "no",
+        "minutes": "<1",
+        "no_caching": "yes"
+      },
+      {
+        "model": "Llama 4 Maverick",
+        "harness": "Antigravity",
+        "mean_score": "0.001",
+        "usd_per_task": "0.060",
+        "estimated": "yes",
+        "minutes": "4",
+        "no_caching": "yes"
+      },
+      {
+        "model": "Llama 4 Maverick",
+        "harness": "Hermes",
+        "mean_score": "0.002",
+        "usd_per_task": "0.061",
+        "estimated": "no",
+        "minutes": "1",
+        "no_caching": "yes"
+      },
+      {
+        "model": "Llama 4 Maverick",
+        "harness": "Claude Code",
+        "mean_score": "0.004",
+        "usd_per_task": "0.084",
+        "estimated": "no",
+        "minutes": "2",
+        "no_caching": "yes"
+      },
+      {
+        "model": "Llama 4 Maverick",
+        "harness": "Pi",
+        "mean_score": "0.007",
+        "usd_per_task": "0.090",
+        "estimated": "no",
+        "minutes": "<1",
+        "no_caching": "yes"
+      },
+      {
+        "model": "gpt-oss 120B",
+        "harness": "Claude Code",
+        "mean_score": "0.042",
+        "usd_per_task": "0.096",
+        "estimated": "no",
+        "minutes": "48",
+        "no_caching": "no"
+      },
+      {
+        "model": "gpt-oss 120B",
+        "harness": "Pi",
+        "mean_score": "0.043",
+        "usd_per_task": "0.13",
+        "estimated": "no",
+        "minutes": "33",
+        "no_caching": "no"
+      },
+      {
+        "model": "gpt-oss 120B",
+        "harness": "Hermes",
+        "mean_score": "0.045",
+        "usd_per_task": "0.17",
+        "estimated": "no",
+        "minutes": "58",
+        "no_caching": "no"
+      },
+      {
+        "model": "Gemma 4 26B",
+        "harness": "Antigravity",
+        "mean_score": "0.052",
+        "usd_per_task": "0.21",
+        "estimated": "yes",
+        "minutes": "95",
+        "no_caching": "no"
+      },
+      {
+        "model": "Gemma 4 26B",
+        "harness": "OpenHands",
+        "mean_score": "0.053",
+        "usd_per_task": "0.84",
+        "estimated": "no",
+        "minutes": "113",
+        "no_caching": "no"
+      },
+      {
+        "model": "Gemini 3.8 Flash",
+        "harness": "OpenCode",
+        "mean_score": "0.261",
+        "usd_per_task": "2.06",
+        "estimated": "no",
+        "minutes": "24",
+        "no_caching": "no"
+      },
+      {
+        "model": "Gemini 3.8 Flash",
+        "harness": "Pi",
+        "mean_score": "0.270",
+        "usd_per_task": "2.24",
+        "estimated": "no",
+        "minutes": "45",
+        "no_caching": "no"
+      },
+      {
+        "model": "Gemini 3.8 Flash",
+        "harness": "Claude Code",
+        "mean_score": "0.303",
+        "usd_per_task": "2.43",
+        "estimated": "no",
+        "minutes": "32",
+        "no_caching": "no"
+      },
+      {
+        "model": "Gemini 4 Hydrogen",
+        "harness": "OpenCode",
+        "mean_score": "0.501",
+        "usd_per_task": "3.64",
+        "estimated": "no",
+        "minutes": "32",
+        "no_caching": "no"
+      },
+      {
+        "model": "Gemini 4 Hydrogen",
+        "harness": "Pi",
+        "mean_score": "0.502",
+        "usd_per_task": "3.82",
+        "estimated": "no",
+        "minutes": "42",
+        "no_caching": "no"
+      },
+      {
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "mean_score": "0.538",
+        "usd_per_task": "5.10",
+        "estimated": "no",
+        "minutes": "45",
+        "no_caching": "no"
+      },
+      {
+        "model": "Gemini 4 Neon",
+        "harness": "OpenCode",
+        "mean_score": "0.539",
+        "usd_per_task": "7.18",
+        "estimated": "no",
+        "minutes": "40",
+        "no_caching": "no"
+      },
+      {
+        "model": "Gemini 4 Neon",
+        "harness": "Claude Code",
+        "mean_score": "0.563",
+        "usd_per_task": "7.94",
+        "estimated": "no",
+        "minutes": "42",
+        "no_caching": "no"
+      },
+      {
+        "model": "Gemini 4 Neon",
+        "harness": "Antigravity",
+        "mean_score": "0.591",
+        "usd_per_task": "8.84",
+        "estimated": "no",
+        "minutes": "44",
+        "no_caching": "no"
+      },
+      {
+        "model": "Gemini 4 Neon",
+        "harness": "Hermes",
+        "mean_score": "0.599",
+        "usd_per_task": "13.01",
+        "estimated": "no",
+        "minutes": "61",
+        "no_caching": "no"
+      }
+    ]
+  }
+}

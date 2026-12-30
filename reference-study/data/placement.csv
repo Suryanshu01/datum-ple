@@ -1,0 +1,4 @@
+design,spread_mm,east_return_mm,added_length_mm,y_limit_mm,xy_limit_mm,nominal_mm,worst_at_9mm,placements,failures,missed_by_y_only
+Original,0,0,0.0,7.25,7.25,314.5,296.5,2825761,1176847,358200
+Spread only,5,0,0.0,9.75,8.0,316.0,298.0,2825761,1142322,365700
+Spread and east return,5,3.5,7.0,9.75,9.75,319.5,301.5,2825761,1058211,281589

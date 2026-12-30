@@ -1,0 +1,30 @@
+task,archived_reward,file_count,group,run_label
+backfeed-energization-reply,1.0,3,Full credit,b96-r1
+cooling-water-flush-plan,0.461348,1,Partial credit,b96-r1
+data-center-site-model,1.0,1,Full credit,run3b
+data-hall-device-takeoff,0.382609,1,Partial credit,b96-r1
+data-hall-mep-routing,0.0,1,Zero with file,run3b
+data-hall-mep-routing-offset,0.0,1,Zero with file,run3b
+division-26-specifications,0.34937,1,Partial credit,b96-r1
+emergency-spillway-check,0.621622,1,Partial credit,b96-r1
+engineers-estimate-check,0.543478,1,Partial credit,b96-r1
+eor-review-corrections,0.301961,1,Partial credit,b96-r1
+fill-compaction-acceptance,0.675926,3,Partial credit,b96-r1
+fire-solve-convergence,0.635659,2,Partial credit,b96-r1
+fire-test-validation-memo,0.807692,1,Partial credit,b96-r1
+footing-settlement-verification,0.532258,2,Partial credit,b96-r1
+foundation-strategy,0.0,0,Zero without file,b96-r1
+frame-extension-method,0.8063,1,Partial credit,b96-r1
+heat-rejection-life-cycle-cost,0.692462,1,Partial credit,b96-r1
+landscape-sheet-revision,0.857143,1,Partial credit,b96-r1
+les-mesh-resolution,0.536585,1,Partial credit,b96-r1
+lv-cable-sizing,0.906575,1,Partial credit,b96-r1
+mv-conveyance-study,0.353437,1,Partial credit,b96-r1
+permission-to-operate-memo,0.909091,3,Partial credit,b96-r1
+pre-application-capacity-response,0.230769,3,Partial credit,b96-r1
+roof-deck-design,0.285714,1,Partial credit,b96-r1
+seismic-diaphragm-shear,0.315966,1,Partial credit,b96-r1
+shoring-design-verification,0.516393,3,Partial credit,b96-r1
+solar-supplemental-review,0.207792,1,Partial credit,b96-r1
+solar-witness-test-package,0.0,0,Zero without file,b96-r1
+wind-diaphragm-shear,0.315873,1,Partial credit,b96-r1

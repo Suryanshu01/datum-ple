@@ -1,0 +1,30 @@
+task,discipline,reward,label,agent,steps,tools,files,final_tool,final_observed,solution_write_steps,uncached
+data-hall-mep-routing,Mechanical,0.0,run3b,my-harness,124,122,1,,,91 101 122,0
+fire-test-validation-memo,Mechanical,0.807692,b96-r1,pi,65,82,1,,,,0
+data-hall-mep-routing-offset,Mechanical,0.0,run3b,my-harness,160,158,1,,,123 126 140 144 158,0
+eor-review-corrections,Structural,0.301961,b96-r1,pi,125,127,1,,,,0
+foundation-strategy,Civil,0.0,b96-r1,pi,73,78,0,bash,False,,0
+landscape-sheet-revision,Civil,0.857143,b96-r1,pi,60,72,1,,,,0
+data-center-site-model,Civil,1.0,run3b,my-harness,39,37,1,,,,0
+engineers-estimate-check,Civil,0.543478,b96-r1,pi,39,46,1,,,,0
+footing-settlement-verification,Civil,0.532258,b96-r1,pi,66,78,2,,,,0
+solar-supplemental-review,Electrical,0.207792,b96-r1,pi,54,70,1,,,,0
+solar-witness-test-package,Electrical,0.0,b96-r1,pi,22,23,0,bash,True,,0
+frame-extension-method,Civil,0.8063,b96-r1,pi,81,94,1,,,,0
+fire-solve-convergence,Mechanical,0.635659,b96-r1,pi,65,85,2,,,,0
+les-mesh-resolution,Mechanical,0.536585,b96-r1,pi,41,53,1,,,,0
+mv-conveyance-study,Electrical,0.353437,b96-r1,pi,90,91,1,,,,383
+data-hall-device-takeoff,Electrical,0.382609,b96-r1,pi,151,180,1,,,,0
+division-26-specifications,Electrical,0.34937,b96-r1,pi,137,140,1,,,,0
+heat-rejection-life-cycle-cost,Mechanical,0.692462,b96-r1,pi,115,119,1,,,,0
+cooling-water-flush-plan,Mechanical,0.461348,b96-r1,pi,111,123,1,,,,0
+wind-diaphragm-shear,Structural,0.315873,b96-r1,pi,111,115,1,,,,0
+seismic-diaphragm-shear,Structural,0.315966,b96-r1,pi,94,94,1,,,,0
+roof-deck-design,Structural,0.285714,b96-r1,pi,97,97,1,,,,0
+fill-compaction-acceptance,Civil,0.675926,b96-r1,pi,58,73,3,,,,0
+shoring-design-verification,Civil,0.516393,b96-r1,pi,69,82,3,,,,0
+emergency-spillway-check,Civil,0.621622,b96-r1,pi,68,84,1,,,,0
+pre-application-capacity-response,Electrical,0.230769,b96-r1,pi,91,113,3,,,,0
+permission-to-operate-memo,Electrical,0.909091,b96-r1,pi,90,101,3,,,,0
+backfeed-energization-reply,Electrical,1.0,b96-r1,pi,69,76,3,,,,0
+lv-cable-sizing,Electrical,0.906575,b96-r1,pi,76,78,1,,,,0

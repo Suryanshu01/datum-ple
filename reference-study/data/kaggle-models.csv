@@ -1,0 +1,78 @@
+model,harness,mean_score,usd_per_task,estimated,minutes,no_caching
+Gemini 4 Neon,Claude Code,0.563,7.94,no,42,no
+Gemini 4 Neon,Antigravity,0.591,8.84,no,44,no
+Gemini 4 Neon,Pi,0.563,8.78,yes,52,no
+Gemini 4 Neon,OpenCode,0.539,7.18,no,40,no
+Gemini 4 Neon,Hermes,0.599,13.01,no,61,no
+Gemini 4 Neon,Codex,0.593,16.83,no,89,no
+Gemini 4 Neon,OpenHands,0.515,15.40,no,74,no
+Gemini 4 Carbon,Claude Code,0.553,17.71,no,121,no
+Gemini 4 Carbon,Antigravity,0.538,5.10,no,45,no
+Gemini 4 Carbon,Pi,0.449,13.48,no,124,no
+Gemini 4 Carbon,OpenCode,0.492,11.88,no,96,no
+Gemini 4 Carbon,Hermes,0.507,15.49,no,120,no
+Gemini 4 Carbon,Codex,0.507,12.55,no,175,no
+Gemini 4 Carbon,OpenHands,0.281,22.68,no,256,no
+Claude Opus 5.5,Claude Code,0.551,17.30,no,63,no
+Claude Opus 5.5,Antigravity,0.496,42.32,yes,42,no
+Claude Opus 5.5,Pi,0.474,13.29,no,71,no
+Claude Opus 5.5,OpenCode,0.492,11.87,no,41,no
+Claude Opus 5.5,Hermes,0.526,17.17,no,70,no
+Claude Opus 5.5,Codex,0.549,30.38,no,110,no
+Claude Opus 5.5,OpenHands,0.525,14.72,no,64,no
+Gemini 4 Hydrogen,Claude Code,0.492,3.99,no,29,no
+Gemini 4 Hydrogen,Antigravity,0.461,4.60,no,34,no
+Gemini 4 Hydrogen,Pi,0.502,3.82,no,42,no
+Gemini 4 Hydrogen,OpenCode,0.501,3.64,no,32,no
+Gemini 4 Hydrogen,Hermes,0.502,7.56,no,48,no
+Gemini 4 Hydrogen,Codex,0.460,23.21,no,92,no
+Gemini 4 Hydrogen,OpenHands,0.301,14.98,no,104,no
+Gemini 4 Argon,Claude Code,0.473,7.62,no,62,no
+Gemini 4 Argon,Antigravity,0.439,6.36,no,63,no
+Gemini 4 Argon,Pi,0.471,5.29,no,70,no
+Gemini 4 Argon,OpenCode,0.406,6.49,no,50,no
+Gemini 4 Argon,Hermes,0.454,7.00,no,55,no
+Gemini 4 Argon,Codex,0.431,7.00,no,85,no
+Gemini 4 Argon,OpenHands,0.350,7.23,no,78,no
+Gemini 3.8 Flash,Claude Code,0.303,2.43,no,32,no
+Gemini 3.8 Flash,Antigravity,0.243,2.68,no,39,no
+Gemini 3.8 Flash,Pi,0.270,2.24,no,45,no
+Gemini 3.8 Flash,OpenCode,0.261,2.06,no,24,no
+Gemini 3.8 Flash,Hermes,0.186,2.26,no,23,no
+Gemini 3.8 Flash,Codex,0.272,3.56,no,48,no
+Gemini 3.8 Flash,OpenHands,0.265,3.20,no,31,no
+GLM 5.2,Claude Code,0.231,19.17,no,110,no
+GLM 5.2,Antigravity,0.214,12.71,yes,87,no
+GLM 5.2,Pi,0.213,16.25,no,129,no
+GLM 5.2,OpenCode,0.252,,no,103,no
+GLM 5.2,Hermes,0.238,11.71,no,73,no
+GLM 5.2,Codex,0.260,14.14,no,121,no
+GLM 5.2,OpenHands,0.221,18.77,no,114,no
+Gemini 3.1 Pro,Claude Code,0.135,4.61,no,21,no
+Gemini 3.1 Pro,Antigravity,0.135,2.70,no,17,no
+Gemini 3.1 Pro,Pi,0.126,3.19,no,40,no
+Gemini 3.1 Pro,OpenCode,0.118,2.91,no,14,no
+Gemini 3.1 Pro,Hermes,0.131,2.92,no,16,no
+Gemini 3.1 Pro,Codex,0.133,4.40,no,24,no
+Gemini 3.1 Pro,OpenHands,0.126,6.93,no,20,no
+Gemma 4 26B,Claude Code,0.035,0.50,no,101,no
+Gemma 4 26B,Antigravity,0.052,0.21,yes,95,no
+Gemma 4 26B,Pi,0.033,0.28,no,78,no
+Gemma 4 26B,OpenCode,0.040,0.42,no,37,no
+Gemma 4 26B,Hermes,0.029,0.26,no,21,no
+Gemma 4 26B,Codex,0.007,0.14,no,19,no
+Gemma 4 26B,OpenHands,0.053,0.84,no,113,no
+gpt-oss 120B,Claude Code,0.042,0.096,no,48,no
+gpt-oss 120B,Antigravity,0.036,,no,38,no
+gpt-oss 120B,Pi,0.043,0.13,no,33,no
+gpt-oss 120B,OpenCode,0.039,0.15,no,44,no
+gpt-oss 120B,Hermes,0.045,0.17,no,58,no
+gpt-oss 120B,Codex,0.038,0.21,no,55,no
+gpt-oss 120B,OpenHands,0.036,0.15,no,60,no
+Llama 4 Maverick,Claude Code,0.004,0.084,no,2,yes
+Llama 4 Maverick,Antigravity,0.001,0.060,yes,4,yes
+Llama 4 Maverick,Pi,0.007,0.090,no,<1,yes
+Llama 4 Maverick,OpenCode,0.000,0.004,no,<1,yes
+Llama 4 Maverick,Hermes,0.002,0.061,no,1,yes
+Llama 4 Maverick,Codex,0.000,0.086,no,2,yes
+Llama 4 Maverick,OpenHands,0.007,0.19,no,2,yes
