@@ -1,0 +1,6 @@
+Datum
+Original harness code under Apache-2.0. Original documentation and writeup under CC BY 4.0.
+taskbridge.py is the unmodified Google LLC 2026 reference bridge from
+https://github.com/google-research/ple/blob/40357c967e22240509792623c54ffd4a61e044d3/sample_submissions/taskbridge.py
+distributed under Apache-2.0. Its copyright and license notice are preserved.
+Competition inputs and externally generated artifacts have their own applicable terms.
