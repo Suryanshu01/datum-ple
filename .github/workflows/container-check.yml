@@ -1,0 +1,34 @@
+name: Check PLE Docker images
+on:
+  push:
+    branches: [docker-check]
+permissions: {}
+jobs:
+  test:
+    if: github.repository == 'Suryanshu01/datum-ple' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        entry: [submitted, prototype]
+    steps:
+      - name: Read the public test script at the triggering commit
+        run: |
+          set -euo pipefail
+          git init --quiet
+          git fetch --quiet --no-tags --depth=1 https://github.com/Suryanshu01/datum-ple.git "$GITHUB_SHA"
+          git show "$GITHUB_SHA:docker_check.py" > docker_check.py
+          python3 -m venv "$RUNNER_TEMP/cli"
+          "$RUNNER_TEMP/cli/bin/python" -m pip install --disable-pip-version-check uv==0.13.15
+          echo "$RUNNER_TEMP/cli/bin" >> "$GITHUB_PATH"
+      - name: Validate the pinned checkout, build the image and test WebSockets
+        env:
+          ENTRY: ${{ matrix.entry }}
+        run: |
+          set -euo pipefail
+          if [[ "$ENTRY" == "prototype" ]]; then
+            python3 docker_check.py --prototype
+          else
+            python3 docker_check.py
+          fi
